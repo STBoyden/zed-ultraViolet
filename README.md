@@ -2,8 +2,10 @@
   ultraViolet
 </h1>
 
+> **Note:** The light theme variants in this fork were AI-generated for Samuel Boyden's personal use and are not intended as a long-term supported fork of the original ultraViolet theme.
+
 <h4 align="center">
-  A dark, violet-toned theme designed for quality & visual comfort ◡̈
+  A violet-toned theme collection designed for quality & visual comfort ◡̈
 </h4>
 
 ## Preview
@@ -25,7 +27,7 @@
 1. Open **Zed**
 2. Navigate to the settings menu ( <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> )
 3. Search for '**ultraViolet**' & click install
-4. Select '**ultraViolet**' in the theme selector ( <kbd>Ctrl</kbd>+<kbd>K</kbd>+<kbd>T</kbd> )
+4. Select '**ultraViolet**', '**ultraViolet Blur**', '**ultraViolet Light**', or '**ultraViolet Light Blur**' in the theme selector ( <kbd>Ctrl</kbd>+<kbd>K</kbd>+<kbd>T</kbd> )
 5. Enjoy!
 
 ## Link
@@ -35,12 +37,11 @@ https://zed.dev/extensions/ultraviolet-theme
 Below is the current list of planned features and community-requested fixes. If you have a feature request or bug to report, open an issue [here](https://github.com/Gurvirr/zed-ultraViolet/issues):
 
 **Released:**
+- [x] ultraViolet Light
+- [x] ultraViolet Light Blur
 - [x] [ultraViolet Blur](https://github.com/Gurvirr/zed-ultraViolet/issues/1#issuecomment-4274246531)
 - [x] [Better project panel (.gitignore)](https://github.com/Gurvirr/zed-ultraViolet/issues/3)
 - [x] [Better markdown syntax (bold)](https://github.com/Gurvirr/zed-ultraViolet/issues/2)
-
-**In progress:**
-- [ ] ultraViolet Light
 
 **In planning:**
 - [ ] [ultraViolet for VS Code](https://github.com/Gurvirr/zed-ultraViolet/issues/4)
